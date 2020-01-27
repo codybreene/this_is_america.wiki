@@ -20,7 +20,7 @@ In addition, this project will include:
 The app will consist of a single screen with a map of the United States, 
 and nav links to my Github, LinkedIn, and About sections. 
 
-![](https://balsamiq.cloud/sot18a4/pugdoi5)
+[](https://balsamiq.cloud/sot18a4/pugdoi5)
 
 ## Architecture & Technologies
 
